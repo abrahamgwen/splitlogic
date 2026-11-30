@@ -33,9 +33,9 @@ except ImportError:
 logo_path = os.path.join("assets", "splitlogic.png")
 try:
     logo = Image.open(logo_path)
-    st.set_page_config(layout="wide", page_title="SplitLogic v1.0", page_icon=logo)
+    st.set_page_config(layout="wide", page_title="SplitLogic Beta Version", page_icon=logo)
 except FileNotFoundError:
-    st.set_page_config(layout="wide", page_title="SplitLogic v1.0", page_icon="⚡")
+    st.set_page_config(layout="wide", page_title="SplitLogic Beta Version", page_icon="⚡")
     logo = None
 #endregion
 
@@ -286,7 +286,7 @@ with st.sidebar:
     st.markdown("""
     <div style="text-align:center;margin-bottom:18px;">
       <span class="badge">SplitLogic</span>
-      <span class="badge">v1.0</span>
+      <span class="badge">Beta Version</span>
     </div>
     """, unsafe_allow_html=True)
     st.markdown("---")
@@ -1152,7 +1152,7 @@ if app_mode == "Cost Recovery":
         </div>
         """, unsafe_allow_html=True)
 
-    st.markdown('<div class="footer-text">SplitLogic v1.1 · Cost Recovery Module · © 2026</div>',
+    st.markdown('<div class="footer-text">SplitLogic Beta Version · Cost Recovery Module · © 2026</div>',
                 unsafe_allow_html=True)
 #endregion
 
@@ -2398,7 +2398,7 @@ else:
         """, unsafe_allow_html=True)
 
     st.markdown(
-        '<div class="footer-text">SplitLogic v1.1 - Gross Split Module - 2026</div>',
+        '<div class="footer-text">SplitLogic Beta Version - Gross Split Module - 2026</div>',
         unsafe_allow_html=True,
     )
 #endregion
