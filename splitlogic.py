@@ -1,6 +1,6 @@
 #region Judul
 # ──────────────────────────────────────────
-# SplitLogic v1.0 – PSC Modelling
+# SplitLogic Beta Version – PSC Modelling
 # Created by Abraham Gwen Bramanti
 # Last edited: 4/28/2026
 # ──────────────────────────────────────────
